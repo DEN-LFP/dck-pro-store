@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Профессиональный электроинструмент DCK с оплатой картой и автоматическим выставлением счетов для организаций." />
+  <title>DCK Pro — профессиональный инструмент без лишних пауз</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topline"><span>Официальная поставка DCK</span><span>Бесплатная доставка от 30 000 ₽</span><span>Гарантия до 3 лет</span></div>
+  <header class="header">
+    <a class="logo" href="#" aria-label="DCK Pro"><span>DCK</span><small>PRO STORE</small></a>
+    <button class="catalog-btn" id="catalogBtn"><i></i> Каталог</button>
+    <label class="search"><svg><use href="#searchIcon"/></svg><input id="search" placeholder="Название, артикул или категория"/><kbd>⌘ K</kbd></label>
+    <a class="phone" href="tel:88005506262"><b>8 800 550-62-62</b><small>Пн–Пт, 9:00–18:00</small></a>
+    <button class="icon-btn" aria-label="Профиль"><svg><use href="#userIcon"/></svg></button>
+    <button class="cart-btn" id="cartBtn"><svg><use href="#cartIcon"/></svg><span>Корзина</span><b id="cartCount">2</b></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <div class="eyebrow">Инструмент, который держит темп</div>
+        <h1>Профессиональная<br><em>мощность DCK</em></h1>
+        <p>Для стройки, производства и мастерской. В наличии на складе с официальной гарантией.</p>
+        <div class="hero-actions"><a class="primary" href="#catalog">Выбрать инструмент <span>→</span></a><button class="play"><i>▶</i> Смотреть в работе</button></div>
+        <div class="hero-proof"><div><b>24 ч</b><span>отгрузка со склада</span></div><div><b>60+</b><span>стран выбирают DCK</span></div><div><b>3 года</b><span>расширенная гарантия</span></div></div>
+      </div>
+    </section>
+
+    <section class="buy-switch">
+      <div><span class="section-kicker">Покупайте как удобно</span><h2>Один каталог. Два простых сценария.</h2></div>
+      <div class="buyer-cards">
+        <button class="buyer-card active" data-mode="business"><span class="buyer-icon"><svg><use href="#buildingIcon"/></svg></span><span><b>Для бизнеса</b><small>Счёт с НДС за 1 минуту</small></span><i>→</i></button>
+        <button class="buyer-card" data-mode="person"><span class="buyer-icon"><svg><use href="#cardIcon"/></svg></span><span><b>Для себя</b><small>Картой или через СБП</small></span><i>→</i></button>
+      </div>
+    </section>
+
+    <section class="categories" id="catalog">
+      <div class="section-head"><div><span class="section-kicker">Каталог</span><h2>Под задачу и нагрузку</h2></div><a href="#products">Смотреть весь каталог <span>→</span></a></div>
+      <div class="category-grid">
+        <button class="category active" data-filter="all"><span>01</span><svg><use href="#drillIcon"/></svg><b>Аккумуляторный<br>инструмент</b><small>142 модели</small></button>
+        <button class="category" data-filter="grinder"><span>02</span><svg><use href="#grinderIcon"/></svg><b>Шлифовальные<br>машины</b><small>38 моделей</small></button>
+        <button class="category" data-filter="hammer"><span>03</span><svg><use href="#hammerIcon"/></svg><b>Перфораторы<br>и отбойники</b><small>27 моделей</small></button>
+        <button class="category" data-filter="saw"><span>04</span><svg><use href="#sawIcon"/></svg><b>Пилы и<br>лобзики</b><small>31 модель</small></button>
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <div class="section-head"><div><span class="section-kicker">Выбор профессионалов</span><h2>Бестселлеры DCK</h2></div><div class="arrows"><button>←</button><button>→</button></div></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="b2b">
+      <div class="b2b-copy"><span class="section-kicker light">Закупки для бизнеса</span><h2>Счёт готов быстрее,<br>чем остынет кофе</h2><p>Добавьте товары в корзину, укажите ИНН — реквизиты заполнятся автоматически. Скачайте счёт с НДС и отправьте в бухгалтерию.</p><div class="steps"><span><i>1</i>Корзина</span><b></b><span><i>2</i>ИНН</span><b></b><span><i>3</i>Счёт PDF</span></div><button class="primary" id="invoiceCta">Получить счёт <span>→</span></button></div>
+      <div class="invoice-card"><div class="inv-head"><span class="logo mini"><b>DCK</b></span><span>СЧЁТ НА ОПЛАТУ<br><small>№ 04829 от 19.08.2026</small></span></div><div class="inv-row"><span>Поставщик</span><b>ООО «ДКС ПРО»</b></div><div class="inv-row"><span>Покупатель</span><b>ООО «СТРОЙ ВЕКТОР»</b></div><div class="inv-table"><span>Наименование</span><span>Кол.</span><span>Сумма</span><b>Дрель-шуруповерт DCK</b><b>2</b><b>31 980 ₽</b><b>УШМ аккумуляторная DCK</b><b>1</b><b>19 490 ₽</b></div><div class="inv-total"><span>В том числе НДС 20%</span><b>ИТОГО: 51 470 ₽</b></div><div class="stamp">ОПЛАТА<br>ОЖИДАЕТСЯ</div></div>
+    </section>
+  </main>
+
+  <footer><a class="logo dark" href="#"><span>DCK</span><small>PRO STORE</small></a><p>Профессиональный электроинструмент<br>для тех, кто отвечает за результат.</p><div><b>Покупателям</b><a>Доставка и оплата</a><a>Гарантия</a><a>Возврат</a></div><div><b>Бизнесу</b><a>Оптовые поставки</a><a>Тендерный отдел</a><a>Скачать реквизиты</a></div><div><b>Контакты</b><a>8 800 550-62-62</a><a>sales@dck-pro.ru</a></div></footer>
+
+  <div class="drawer-backdrop" id="backdrop"></div>
+  <aside class="drawer" id="drawer"><button class="close" id="closeDrawer">×</button><span class="section-kicker">Ваш заказ</span><h2>Корзина <small id="drawerCount">2 товара</small></h2><div id="cartItems"></div><div class="cart-summary"><span>Товары</span><b id="subtotal">0 ₽</b><span>Доставка</span><b class="green">Бесплатно</b><strong>Итого</strong><strong id="total">0 ₽</strong></div><div class="checkout-tabs"><button class="active" data-checkout="business">Юрлицо</button><button data-checkout="person">Физлицо</button></div><form id="checkoutForm"><div id="businessFields"><label>ИНН организации<input id="inn" inputmode="numeric" placeholder="10 или 12 цифр" maxlength="12"></label><p class="hint">Реквизиты заполнятся автоматически</p></div><div id="personFields" hidden><label>Имя и фамилия<input placeholder="Алексей Петров"></label><label>Телефон<input placeholder="+7 999 000-00-00"></label></div><button class="primary full" type="submit" id="checkoutSubmit">Сформировать счёт PDF <span>→</span></button></form><p class="legal">Нажимая кнопку, вы соглашаетесь с условиями обработки данных</p></aside>
+  <div class="toast" id="toast"><b>✓</b><span id="toastText">Товар добавлен в корзину</span></div>
+
+  <svg class="defs" aria-hidden="true"><defs>
+    <symbol id="searchIcon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol><symbol id="userIcon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></symbol><symbol id="cartIcon" viewBox="0 0 24 24"><path d="M3 4h2l2 11h11l2-8H6"/><circle cx="9" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></symbol><symbol id="buildingIcon" viewBox="0 0 24 24"><path d="M4 21V7l8-4 8 4v14M8 9h2m4 0h2M8 13h2m4 0h2M9 21v-4h6v4"/></symbol><symbol id="cardIcon" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></symbol>
+    <symbol id="drillIcon" viewBox="0 0 160 100"><path d="M18 38h81l22 13v20H73L60 60H18zM99 38V24h28l14 12-20 15M79 71v20H54L42 59m80-8 25-1v11h-26"/></symbol><symbol id="grinderIcon" viewBox="0 0 160 100"><path d="M25 63h72l30-24 18 20-33 27H37zM29 57 16 43l8-8 24 23m72-10 10-16 8 5-8 17"/><circle cx="128" cy="68" r="24"/></symbol><symbol id="hammerIcon" viewBox="0 0 160 100"><path d="M13 33h91l27 13v19H93L72 53H13zm78 32-6 28H59L48 53m82-6h18v12h-18"/></symbol><symbol id="sawIcon" viewBox="0 0 160 100"><path d="M20 53h91l16 25H34zM66 53l8-27h35l20 27M45 78h89"/><circle cx="88" cy="70" r="27"/></symbol>
+  </defs></svg>
+  <script src="app.js"></script>
+</body>
+</html>
